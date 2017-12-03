@@ -10,3 +10,6 @@ http://macappstore.org/expat/
 
 lib は /usr/local/opt/expat/lib 以下に入る
 
+## ビルド
+
+あとは特に気にすることなく mruby をクローンして build_config.rb に mruby-expat へのパスを追加しビルドでいける 
